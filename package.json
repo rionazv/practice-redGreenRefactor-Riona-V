@@ -1,0 +1,27 @@
+{
+  "name": "practice-redgreenrefactor-riona-v",
+  "version": "1.0.0",
+  "description": "",
+  "main": "countVowels.js",
+  "directories": {
+    "test": "jest"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rionazv/practice-redGreenRefactor-Riona-V.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rionazv/practice-redGreenRefactor-Riona-V/issues"
+  },
+  "homepage": "https://github.com/rionazv/practice-redGreenRefactor-Riona-V#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
